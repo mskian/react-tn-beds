@@ -7019,10 +7019,10 @@ makeerror@1.0.x:
   dependencies:
     tmpl "1.0.x"
 
-match-sorter@^7.0.0:
-  version "7.0.0"
-  resolved "https://registry.yarnpkg.com/match-sorter/-/match-sorter-7.0.0.tgz#a85719b30447ce1022203ed4b83320df4e1bc4c6"
-  integrity sha512-J1370vFVhvn81QrUYv54y3IZbsaG1X4otKSwtGZbyfZxgWgjVxdRkASY+uaT2IlQUGeWFBEPbGFVKv1DNnHYKA==
+match-sorter@^8.3.2:
+  version "8.3.2"
+  resolved "https://registry.yarnpkg.com/match-sorter/-/match-sorter-8.3.2.tgz#dc019062694cc7f157fd87fdc2876d34174b131a"
+  integrity sha512-XR53gtlnlFYooGPyxYyv3QDxeBKjpqWuiGLhcpu9JLs7KbUAU460FpNXBJ4VBy49oRnarPmx9+5y7M9dHzfJaA==
   dependencies:
     "@babel/runtime" "^7.23.8"
     remove-accents "0.5.0"
